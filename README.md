@@ -103,6 +103,7 @@ The `src/infrastructure/` directory contains Terraform that provisions:
 | `project_id` | GCP project ID |
 | `api_image` | Container image URI for the API (e.g. `gcr.io/PROJECT/api:TAG`) |
 | `web_image` | Container image URI for the web frontend |
+| `db_image` | Container image URI for the database migration job (e.g. `gcr.io/PROJECT/db:TAG`) |
 | `region` | GCP region (default: `us-central1`) |
 | `environment` | `dev`, `staging`, or `prod` (default: `dev`) |
 
